@@ -332,6 +332,7 @@ body[data-page="home"] .skip-link:focus { background: var(--nexora-copper); colo
 }
 @media (prefers-reduced-motion: reduce) {
   body[data-page="home"] .route { animation: none; }
+  body[data-page="home"] .map-packets { display: none; }
   body[data-page="home"] .atlas-primary-link,
   body[data-page="home"] .atlas-process-list li { transition: none; }
 }
