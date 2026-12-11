@@ -2,7 +2,7 @@
 .architecture-page{--arch-ink:#202522;--arch-paper:#eae8df;--arch-stone:#c8c7bc;--arch-slate:#777d78;--arch-deep:#303b37;--arch-copper:#c16f48;background:var(--arch-paper);color:var(--arch-ink)}
 .architecture-page .site-header{background:var(--arch-paper);border-color:#d5d3c9}
 .architecture-page .brand-symbol{background:var(--arch-ink);border-radius:0}
-.architecture-page .brand-dot,.architecture-page .site-nav a:hover,.architecture-page .site-nav a[aria-current=page){color:var(--arch-copper)}
+
 .architecture-page .site-nav .nav-contact{background:var(--arch-ink);color:var(--arch-paper);border-radius:0}
 .architecture-page .site-nav .nav-contact:hover{background:var(--arch-copper);color:#fff}
 .architecture-page a:focus-visible,.architecture-page button:focus-visible{outline:2px solid var(--arch-copper);outline-offset:4px}
@@ -88,3 +88,5 @@
 @media(max-width:900px){.arch-intro-grid,.arch-atlas-heading,.arch-decisions-head{grid-template-columns:1fr;gap:35px}.arch-intro-grid{padding:75px 0}.arch-intro-aside{max-width:500px}.arch-map-layout{grid-template-columns:1fr}.arch-map,.arch-map-layout{min-height:0}.arch-layer-detail{min-height:480px}.arch-detail-code{margin-top:50px}.arch-layer-list{width:72%}.arch-tab-panel{grid-template-columns:60px 1fr}.arch-tab-panel ul{grid-column:2}.arch-outro{align-items:flex-start;flex-direction:column}}
 @media(max-width:560px){.arch-intro{padding-top:25px}.arch-intro-meta{font-size:.52rem}.arch-intro h1{font-size:clamp(3.5rem,17vw,5rem)}.arch-atlas,.arch-decisions,.arch-quality{padding-top:75px;padding-bottom:80px}.arch-map{padding:20px 14px}.arch-layer-list{width:85%;margin-top:40px}.arch-layer{grid-template-columns:30px 1fr 16px;padding:10px}.arch-map-legend span:last-child{margin-left:0}.arch-layer-detail{padding:27px 23px}.arch-tabs{overflow-x:auto}.arch-tab{flex:none;padding:17px 14px}.arch-tab-panel{grid-template-columns:1fr;gap:20px;padding:30px 5px}.arch-tab-panel ul{grid-column:auto}.arch-quality-list article{grid-template-columns:32px 1fr;gap:13px}.arch-quality-list article>b{grid-column:2;text-align:left}.arch-rule{font-size:.52rem}}
 @media(prefers-reduced-motion:reduce){.arch-flow-pulse{animation:none}.arch-layer{transition:none}}
+
+.architecture-page .brand-dot,.architecture-page .site-nav a:hover,.architecture-page .site-nav a[aria-current="page"]{color:var(--arch-copper)}
